@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Rehan Khan</h1>
+    <p>rehan@gmail.com </p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="hero">
+    <h2>About Me</h2>
+    <p>
+      Hi! I am a first-year CSE DS student who loves coding and solving problems.
+      I am learning C++ and web development, and I enjoy building small projects.
+    </p>
+    <button id="Btn">Read More</button>
+    <p id="moreInfo" class="hidden">
+      Apart from coding, I enjoy learning new technologies, working on
+      puzzles and improving my problem-solving skills every day.
+    </p>
+    
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>B.Tech in Data Science</h3>
+      <p>KIET DEEMED TO BE UNIVERSITY | 2026 - Present</p>
+    </div>
+    <div class="card">
+      <h3>Senior Secondary (Class 12)</h3>
+      <p>ABC PUBLIC SCHOOL | Year: 2025</p>
+    </div>
+    <div class="card">
+      <h3>Secondary (Class 10)</h3>
+      <p>ABC PUBLIC SCHOOL | Year: 2023</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">C++</div>
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Problem Solving</div>
+      <div class="card">Git</div>
+      <div class="card">Git Hub</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Calculator</h3>
+        <p>A simple calculator program made using C++.</p>
+      </div>
+      <div class="card">
+        <h3>To-Do List</h3>
+        <p>A web app to add and remove daily tasks using JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Number Guessing Game</h3>
+        <p>A fun game where the user guesses a random number.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="text" id="email" placeholder="Your Email">
+      <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Submit</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>2026 Rehan Khan. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
